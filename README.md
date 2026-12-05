@@ -28,4 +28,4 @@ Ready to start trading? You can download the latest stable version and pre-built
 👉 **[Access the Releases Page](../../releases)**
 
 Simply grab the latest package, apply your license key, configure your API keys, and launch the bot.
- 
+  
